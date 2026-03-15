@@ -1,0 +1,63 @@
+/* Page base */
+body {
+  margin: 0px;
+  padding: 0px;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* Typography */
+p {
+  text-align: center;
+}
+
+h1 {
+  text-align: center;
+  color: black;
+}
+
+a {
+  text-align: center;
+  display: block;
+}
+
+/* Layout boxes */
+.box1 {
+  width: 50%;
+  background-color: rgb(134, 186, 206);
+  padding: 20px;
+  box-sizing: border-box;
+  border: white solid 1px;
+}
+
+.box2 {
+  width: 50%;
+  height: 15%;
+  background-color: rgb(200, 150, 211);
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.box3 {
+  width: 100%;
+  background-color: rgb(172, 213, 230);
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.box4 {
+  width: 50%;
+  height: 500px;
+  background-color: rgb(148, 77, 121);
+  padding: 20px;
+  box-sizing: border-box;
+  border: white solid 1px;
+}
+
+/* Internal project blocks */
+#internal1 {
+  border: 1px solid #ccc;
+  background-color: #dcbdda;
+  padding: 10px;
+  margin: 5px 0;
+}
